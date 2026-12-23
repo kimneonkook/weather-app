@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  color: white;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.app.idle         { background-color: #2c578b; }
+.app.day          { background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("./assets/day.jpeg"); }
+.app.night        { background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("./assets/night.jpeg"); }
+.app.cloudy       { background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("./assets/cloudy.jpeg"); }
+.app.fog          { background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("./assets/fog.jpeg"); }
+.app.drizzle      { background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("./assets/drizzle.jpeg"); }
+.app.rain         { background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("./assets/rain.jpeg"); }
+.app.snow         { background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("./assets/snow.jpeg"); }
+.app.thunderstorm { background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("./assets/thunderstorm.jpeg"); }
+
+input {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 14px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.25);
+  text-align: center;
+}
+
+.temp {
+  font-size: 56px;
+  margin: 0;
+}
+
+.favorites {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 16px;
+  }
+  .temp {
+    font-size: 44px;
+  }
+}
